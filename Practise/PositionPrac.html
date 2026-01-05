@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <title>Position practise</title>
+
+        
+
+        <style>
+
+            .sidebar1{
+                position: fixed;
+                background-color:rgba(30, 28, 28, 0.856);
+                left: 0;
+                top: 0;
+               bottom: 0;
+               padding-top: 10px;
+               padding-right: 10px;
+               padding-left: 10px;
+               
+            }
+            img{
+                width: 40px;
+                height: 40px;
+                object-fit: cover;
+                border-radius:20px;
+                margin-bottom: 10px;
+            }
+
+
+            .sidebar2{
+                display: flex;
+                flex-direction:column;
+                position: fixed;
+                background-color:grey;
+                top: 0;
+                bottom: 0;
+                left:60px;
+                padding-left:20px;
+                padding-right: 20px;
+
+            }
+
+            .info{
+                color: white;
+            }
+           
+
+            
+        </style>
+
+    </head>
+
+    <body style="
+        padding-left:100px;
+    ">
+        <div class="sidebar1">
+            <div class="img1">
+                <img src="download (1).jpeg">
+            </div>
+
+            <div class="img2">
+                <img src="download.jpeg">
+            </div>
+
+            <div class="img3">
+                <img src="download258.jpeg">
+            </div>
+        </div>
+
+        <div class="sidebar2">
+           <div style="display: flex; justify-content: space-between;
+           margin-bottom:10px;
+           ">
+            <div class="info">INFO</div>
+            <div style="color: lightgray;">+</div>
+        </div>
+            
+            <div style="color: lightgray;
+            margin-bottom: 8px;
+            "># new-videos</div>
+            <div style="color: lightgray;margin-bottom: 8px"># updates</div>
+            <div style="color: lightgray;margin-bottom: 8px"># faq</div>
+        </div>
+
+    </body>
+
+</html>

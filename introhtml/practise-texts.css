@@ -1,0 +1,106 @@
+        
+         p{
+             font-family: Arial, Helvetica, sans-serif;
+            margin-top: 0px;
+            margin-bottom: 0px;
+        }
+        
+        
+        .t{
+            font-family: Arial;
+            font-weight: bolder;
+            margin-bottom: 50px;
+        }
+
+        .B {
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bolder;
+            font-size: larger;
+            margin-bottom:2px;
+        }
+
+        .S{
+            font-style: oblique;
+            color: red;
+            font-weight: normal;
+            margin-bottom: 50px;
+        }
+
+       
+
+        .First{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight:bolder;
+            margin-bottom: 3px;
+        }
+
+        .Begin{
+            font-weight: normal;
+            color: gray;
+            margin-bottom: 20px;
+
+        }
+
+        .Course{
+            font-weight: 100;
+            width: 250px;
+            font-family:Arial, Helvetica, sans-serif;
+            margin-bottom: 10px;
+        }
+        
+        .Get{
+            background-color: green;
+            border-radius:6px;
+            text-align: center;
+            color: white;
+            border-style: none;
+            padding-top: 10px;
+            padding-right: 15px;
+            padding-bottom: 10px;
+            padding-left: 15px;
+
+            margin-bottom: 20px;
+
+        }
+
+        .New{
+            text-align: center;
+            color: red;
+            font-size: small;
+            margin-bottom: 5px;
+        }
+
+        .Mac{
+            text-align: center;
+            font-style: initial;
+            font-weight:548;
+            font-family: Arial, Helvetica, sans-serif;
+            margin-bottom:5px;
+        }
+
+        .Super{
+            text-align: center;
+            font-size:x-large;
+            font-weight: bold;
+            margin-bottom:10px;
+        }
+
+        .From{
+            text-align: center;
+            color: grey;
+            font-weight:500;
+            margin-bottom: 10px;
+        }
+
+        .Buy{
+            margin-left: 340px;
+            text-align: center;
+            background-color: rgb(8, 72, 191);
+            border-style: none;
+            color: white;
+            padding-left:15px;
+            padding-right:15px;
+            padding-top:8px;
+            padding-bottom:8px;
+            border-radius: 20px;
+        }
